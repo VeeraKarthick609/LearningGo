@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "66c1389327569cc2",
+    "type": "split",
+    "children": [
+      {
+        "id": "363ec3df3894f886",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b2d8931efc1b30e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chapter 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a4cf27bc5640d93a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "564aba9a7ff1f73c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a570f2a5e6c3d312",
+    "type": "split",
+    "children": [
+      {
+        "id": "30222e1c950c0345",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "44736b4023e15126",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9ae448b5a61abcf9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "00bd7529e33b1e4a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f99fefa100f6419e",
+    "type": "split",
+    "children": [
+      {
+        "id": "36fbf375ef644843",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6797a0547e09bf0e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Chapter 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Chapter 1"
+            }
+          },
+          {
+            "id": "de5686317e6c08d7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Chapter 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Chapter 1"
+            }
+          },
+          {
+            "id": "50729a844630a6b3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "472d9710d033398c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0a9b7d0f905c4523",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Chapter 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Chapter 1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6b2d8931efc1b30e",
+  "lastOpenFiles": [
+    "README.md",
+    "README.md.tmp.496928.1777462874639",
+    "Chapter 1.md.tmp.496928.1777462583686",
+    "Chapter 1.md.tmp.496928.1777462580202",
+    "Chapter 1.md.tmp.496928.1777462546696",
+    "Chapter 1.md.tmp.496928.1777462538078",
+    "Chapter 1.md.tmp.496928.1777462535732",
+    "learning-go-an-idiomatic-approach-to-real-world-go-programming-1492077216-9781492077213 (1).pdf",
+    "Chapter 1.md",
+    "Welcome.md"
+  ]
+}
