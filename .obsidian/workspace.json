@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chapter 1.md",
+                "file": "Chapter 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapter 1"
+              "title": "Chapter 2"
             }
           }
         ]
@@ -199,17 +199,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "6b2d8931efc1b30e",
+  "active": "564aba9a7ff1f73c",
   "lastOpenFiles": [
+    "Chapter 2.md",
     "README.md",
+    "Chapter 1.md",
+    "Chapter 1.md.tmp.195522.1777635493383",
+    "Chapter 2.md.tmp.195522.1777635481944",
+    "Chapter 2.md.tmp.195522.1777635475102",
+    "Chapter 1.md.tmp.195522.1777635467935",
+    "README.md.tmp.195522.1777635451601",
+    "Chapter 2.md.tmp.195522.1777634910023",
+    "learning-go-an-idiomatic-approach-to-real-world-go-programming-1492077216-9781492077213 (1).pdf",
     "README.md.tmp.496928.1777462874639",
     "Chapter 1.md.tmp.496928.1777462583686",
     "Chapter 1.md.tmp.496928.1777462580202",
-    "Chapter 1.md.tmp.496928.1777462546696",
-    "Chapter 1.md.tmp.496928.1777462538078",
-    "Chapter 1.md.tmp.496928.1777462535732",
-    "learning-go-an-idiomatic-approach-to-real-world-go-programming-1492077216-9781492077213 (1).pdf",
-    "Chapter 1.md",
     "Welcome.md"
   ]
 }

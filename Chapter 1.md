@@ -1,3 +1,7 @@
+[[README]]
+
+# Setting Up Your Go Environment
+
 This chapter helps in installing Go and understanding Go workspace
 
 ## Installation
@@ -127,5 +131,6 @@ golint .
 
 Vetting helps to identify non-syntactical mistakes, like passing the wrong number of parameters to formatting methods or assigning values to variables that are never used. To use inbuilt vetting use the command `go vet`. 
 
+---
 
-
+← [[README]] | Next: [[Chapter 2]] →
